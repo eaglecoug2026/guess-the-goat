@@ -2,8 +2,9 @@
  * Visit counter for the owner's Site Stats page (proctorpilot.com, the
  * owner's own server; D-35). One small message per page opened: the page,
  * the site that sent you, whether this browser has been here before and
- * whether it's its first page today. The server adds phone or computer and
- * the approximate city from the request, then keeps daily totals only: no
+ * whether it's its first page today. The server adds the kind of phone or
+ * computer, the browser or app, the approximate city and the hour of the day
+ * from the request ("details": true, D-43), then keeps daily totals only: no
  * internet address, no player ID. Described on privacy.html.
  *
  * Leave me out: the Site Stats page links here with #leave-me-out=CODE. That
@@ -109,7 +110,8 @@
     utm: url ? (url.searchParams.get('utm_source') || '') : '',
     shared: url ? sharedLink(url) : false,
     first_today: !seen || seen.last !== today,
-    new: !seen && !entry.seen
+    new: !seen && !entry.seen,
+    details: true // privacy.html lists the hour, kind of phone or computer, and browser or app (D-43)
   });
   set(SEEN_KEY, JSON.stringify({ first: (seen && seen.first) || today, last: today }));
   function send() {
