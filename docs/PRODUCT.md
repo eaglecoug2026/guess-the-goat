@@ -3,7 +3,7 @@
 ## What it is
 A daily web game about "Greatest Of All Time" debates. Players try to find the **crowd's** #1 pick in a category in 5 guesses, then name their own GOAT and get a **Hot Take Score** for how far they are from the crowd. It's designed to spread through shared results, the way Wordle did.
 
-**Live (once Pages is enabled):** https://eaglecoug2026.github.io/guess-the-goat/
+**Live:** https://goat.intellismartstaffing.com/ (GitHub Pages with its own address since 2026-11-28, D-41; the old github.io address forwards there)
 **Owner:** Peter (eaglecoug2026). **Build:** Claude. **Content and review:** ChatGPT.
 
 ## Principles

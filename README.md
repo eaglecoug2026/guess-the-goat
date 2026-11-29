@@ -2,7 +2,7 @@
 
 Guess the crowd's greatest of all time.
 
-**Play:** https://eaglecoug2026.github.io/guess-the-goat/
+**Play:** https://goat.intellismartstaffing.com/ (the old address, https://eaglecoug2026.github.io/guess-the-goat/, forwards there; D-41)
 
 ## Project docs
 
