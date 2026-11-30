@@ -7306,5 +7306,2550 @@
         "https://www.baseball-reference.com/players/m/maddugr01.shtml"
       ]
     }
+  },
+  {
+    "id": "reality-tv-show",
+    "label": "Reality TV show",
+    "title": "GOAT reality TV show",
+    "group": "TV",
+    "sub": "Reality TV",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Survivor",
+        20
+      ],
+      [
+        "The Amazing Race",
+        11
+      ],
+      [
+        "Jersey Shore",
+        10
+      ],
+      [
+        "The Bachelor",
+        9
+      ],
+      [
+        "Big Brother",
+        8
+      ],
+      [
+        "American Idol",
+        8
+      ],
+      [
+        "Keeping Up with the Kardashians",
+        7
+      ],
+      [
+        "Love Island",
+        6
+      ],
+      [
+        "The Real World",
+        5
+      ],
+      [
+        "Shark Tank",
+        5
+      ],
+      [
+        "The Great British Baking Show",
+        0
+      ],
+      [
+        "Queer Eye",
+        0
+      ],
+      [
+        "Top Chef",
+        0
+      ],
+      [
+        "The Voice",
+        0
+      ],
+      [
+        "Vanderpump Rules",
+        0
+      ],
+      [
+        "Deadliest Catch",
+        0
+      ]
+    ],
+    "clues": {
+      "Survivor": [
+        "Premiered on CBS in May 2000, based on a Swedish show.",
+        "Jeff Probst has hosted every season.",
+        "Players are split into tribes and vote each other out at Tribal Council.",
+        "Its motto is Outwit, Outplay, Outlast."
+      ],
+      "The Amazing Race": [
+        "Phil Keoghan has hosted it since it began in 2001.",
+        "Won the first seven Emmys ever given for a reality-competition program.",
+        "Teams of two travel the world and face Roadblocks and Detours.",
+        "Each leg ends at a Pit Stop, where the last team may be eliminated."
+      ],
+      "Jersey Shore": [
+        "Aired on MTV from 2009 to 2012, with a revival from 2018.",
+        "Its first season was filmed in a beach house in Seaside Heights.",
+        "Made GTL (gym, tan, laundry) a catchphrase.",
+        "Its cast included Snooki, The Situation and JWoww."
+      ]
+    },
+    "sources": {
+      "Survivor": [
+        "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)"
+      ],
+      "The Amazing Race": [
+        "https://en.wikipedia.org/wiki/The_Amazing_Race_(American_TV_series)"
+      ],
+      "Jersey Shore": [
+        "https://en.wikipedia.org/wiki/Jersey_Shore_(TV_series)"
+      ]
+    }
+  },
+  {
+    "id": "late-night-host",
+    "label": "Late-night host",
+    "title": "GOAT late-night host",
+    "group": "TV",
+    "sub": "Late-night host",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Johnny Carson",
+        30
+      ],
+      [
+        "David Letterman",
+        18
+      ],
+      [
+        "Conan O'Brien",
+        12
+      ],
+      [
+        "Jimmy Fallon",
+        7
+      ],
+      [
+        "Stephen Colbert",
+        7
+      ],
+      [
+        "Jay Leno",
+        6
+      ],
+      [
+        "Jimmy Kimmel",
+        5
+      ],
+      [
+        "Jon Stewart",
+        5
+      ],
+      [
+        "Craig Ferguson",
+        3
+      ],
+      [
+        "Arsenio Hall",
+        2
+      ],
+      [
+        "Seth Meyers",
+        0
+      ],
+      [
+        "Trevor Noah",
+        0
+      ],
+      [
+        "Jack Paar",
+        0
+      ],
+      [
+        "Steve Allen",
+        0
+      ],
+      [
+        "Craig Kilborn",
+        0
+      ],
+      [
+        "James Corden",
+        0
+      ]
+    ],
+    "clues": {
+      "Johnny Carson": [
+        "Was born in Corning, Iowa, in 1925 and grew up in Nebraska.",
+        "Played the psychic Carnac the Magnificent in a recurring sketch.",
+        "Ed McMahon introduced him every night with \"Heeeere's...\"",
+        "Hosted The Tonight Show for 30 years, from 1962 to 1992."
+      ],
+      "David Letterman": [
+        "Was born in Indianapolis in 1947 and once worked as a TV weatherman.",
+        "Read a Top Ten List on his show most nights.",
+        "Paul Shaffer led his house band for more than 30 years.",
+        "Hosted the Late Show on CBS from 1993 to 2015."
+      ],
+      "Conan O'Brien": [
+        "Wrote for The Simpsons, including the episode Marge vs. the Monorail.",
+        "Was president of the Harvard Lampoon in college.",
+        "Hosted the Academy Awards in 2025.",
+        "Took over NBC's Late Night in 1993, with Andy Richter as his sidekick."
+      ]
+    },
+    "sources": {
+      "Johnny Carson": [
+        "https://en.wikipedia.org/wiki/Johnny_Carson"
+      ],
+      "David Letterman": [
+        "https://en.wikipedia.org/wiki/David_Letterman"
+      ],
+      "Conan O'Brien": [
+        "https://en.wikipedia.org/wiki/Conan_O'Brien"
+      ]
+    }
+  },
+  {
+    "id": "game-show",
+    "label": "Game show",
+    "title": "GOAT game show",
+    "group": "TV",
+    "sub": "Game show",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Jeopardy!",
+        30
+      ],
+      [
+        "The Price Is Right",
+        18
+      ],
+      [
+        "Wheel of Fortune",
+        16
+      ],
+      [
+        "Family Feud",
+        12
+      ],
+      [
+        "Who Wants to Be a Millionaire",
+        8
+      ],
+      [
+        "Deal or No Deal",
+        5
+      ],
+      [
+        "The Newlywed Game",
+        3
+      ],
+      [
+        "Match Game",
+        3
+      ],
+      [
+        "Let's Make a Deal",
+        2
+      ],
+      [
+        "Hollywood Squares",
+        2
+      ],
+      [
+        "Password",
+        0
+      ],
+      [
+        "Press Your Luck",
+        0
+      ],
+      [
+        "Wipeout",
+        0
+      ],
+      [
+        "Minute to Win It",
+        0
+      ],
+      [
+        "Supermarket Sweep",
+        0
+      ],
+      [
+        "The Weakest Link",
+        0
+      ]
+    ],
+    "clues": {
+      "Jeopardy!": [
+        "Was created by Merv Griffin and first aired in 1964.",
+        "Ken Jennings won 74 games in a row on it in 2004.",
+        "Alex Trebek hosted it for 37 seasons.",
+        "Contestants must phrase every response as a question."
+      ],
+      "The Price Is Right": [
+        "Drew Carey became its host in 2007.",
+        "Bob Barker hosted it for 35 years.",
+        "Its games include Plinko, and contestants spin a big wheel.",
+        "Contestants are called down with \"Come on down!\""
+      ],
+      "Wheel of Fortune": [
+        "Was created by Merv Griffin and first aired in 1975.",
+        "Ryan Seacrest became its host in 2024.",
+        "Pat Sajak hosted it with Vanna White for 41 seasons.",
+        "Contestants solve word puzzles and can buy a vowel."
+      ]
+    },
+    "sources": {
+      "Jeopardy!": [
+        "https://en.wikipedia.org/wiki/Jeopardy!"
+      ],
+      "The Price Is Right": [
+        "https://en.wikipedia.org/wiki/The_Price_Is_Right_(American_game_show)"
+      ],
+      "Wheel of Fortune": [
+        "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)"
+      ]
+    }
+  },
+  {
+    "id": "country-singer",
+    "label": "Country singer",
+    "title": "GOAT country singer",
+    "group": "Music",
+    "sub": "Country singer",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Johnny Cash",
+        22
+      ],
+      [
+        "Dolly Parton",
+        16
+      ],
+      [
+        "Garth Brooks",
+        12
+      ],
+      [
+        "George Strait",
+        10
+      ],
+      [
+        "Willie Nelson",
+        8
+      ],
+      [
+        "Hank Williams",
+        6
+      ],
+      [
+        "Patsy Cline",
+        5
+      ],
+      [
+        "Reba McEntire",
+        4
+      ],
+      [
+        "Merle Haggard",
+        4
+      ],
+      [
+        "Luke Combs",
+        3
+      ],
+      [
+        "Shania Twain",
+        0
+      ],
+      [
+        "Alan Jackson",
+        0
+      ],
+      [
+        "Morgan Wallen",
+        0
+      ],
+      [
+        "Loretta Lynn",
+        0
+      ],
+      [
+        "Chris Stapleton",
+        0
+      ],
+      [
+        "Kenny Rogers",
+        0
+      ]
+    ],
+    "clues": {
+      "Johnny Cash": [
+        "Was born in Kingsland, Arkansas, in 1932.",
+        "Recorded live albums at Folsom Prison and San Quentin.",
+        "Married June Carter in 1968.",
+        "Was known as The Man in Black."
+      ],
+      "Dolly Parton": [
+        "Was born in Sevier County, Tennessee, the fourth of 12 children.",
+        "Her Imagination Library mails free books to young children.",
+        "Starred with Jane Fonda and Lily Tomlin in the movie 9 to 5.",
+        "Wrote both Jolene and I Will Always Love You."
+      ],
+      "Garth Brooks": [
+        "Was born in Tulsa, Oklahoma, in 1962.",
+        "Recorded a 1999 album as his alter ego Chris Gaines.",
+        "The RIAA ranks him as the top-selling solo album artist in the US.",
+        "His hits include Friends in Low Places and The Dance."
+      ]
+    },
+    "sources": {
+      "Johnny Cash": [
+        "https://en.wikipedia.org/wiki/Johnny_Cash"
+      ],
+      "Dolly Parton": [
+        "https://en.wikipedia.org/wiki/Dolly_Parton"
+      ],
+      "Garth Brooks": [
+        "https://en.wikipedia.org/wiki/Garth_Brooks"
+      ]
+    }
+  },
+  {
+    "id": "boy-band",
+    "label": "Boy band",
+    "title": "GOAT boy band",
+    "group": "Music",
+    "sub": "Boy band",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Backstreet Boys",
+        28
+      ],
+      [
+        "NSYNC",
+        22
+      ],
+      [
+        "The Jackson 5",
+        12
+      ],
+      [
+        "BTS",
+        10
+      ],
+      [
+        "One Direction",
+        9
+      ],
+      [
+        "New Kids on the Block",
+        6
+      ],
+      [
+        "Boyz II Men",
+        5
+      ],
+      [
+        "New Edition",
+        3
+      ],
+      [
+        "The Monkees",
+        2
+      ],
+      [
+        "98 Degrees",
+        2
+      ],
+      [
+        "Take That",
+        0
+      ],
+      [
+        "Westlife",
+        0
+      ],
+      [
+        "Menudo",
+        0
+      ],
+      [
+        "Hanson",
+        0
+      ],
+      [
+        "Jonas Brothers",
+        0
+      ],
+      [
+        "O-Town",
+        0
+      ]
+    ],
+    "clues": {
+      "Backstreet Boys": [
+        "Formed in Orlando in 1993 and was managed by Lou Pearlman.",
+        "Its 1999 album Millennium sold more than a million copies in its first week.",
+        "Had a 1999 hit with I Want It That Way.",
+        "Its members include Nick Carter, AJ McLean and Brian Littrell."
+      ],
+      "NSYNC": [
+        "Formed in Orlando in 1995 and was also managed by Lou Pearlman.",
+        "Its album No Strings Attached sold 2.4 million copies in its first week.",
+        "Had a 2000 hit with Bye Bye Bye.",
+        "Its members included Justin Timberlake and JC Chasez."
+      ],
+      "The Jackson 5": [
+        "Was formed by brothers in Gary, Indiana.",
+        "Its first four Motown singles all reached No. 1.",
+        "Had hits with ABC and I Want You Back.",
+        "Its lead singer was a young Michael."
+      ]
+    },
+    "sources": {
+      "Backstreet Boys": [
+        "https://en.wikipedia.org/wiki/Backstreet_Boys"
+      ],
+      "NSYNC": [
+        "https://en.wikipedia.org/wiki/NSYNC"
+      ],
+      "The Jackson 5": [
+        "https://en.wikipedia.org/wiki/The_Jackson_5"
+      ]
+    }
+  },
+  {
+    "id": "rb-singer",
+    "label": "R&B singer",
+    "title": "GOAT R&B singer",
+    "group": "Music",
+    "sub": "R&B singer",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Whitney Houston",
+        18
+      ],
+      [
+        "Beyoncé",
+        16
+      ],
+      [
+        "Marvin Gaye",
+        12
+      ],
+      [
+        "Aretha Franklin",
+        10
+      ],
+      [
+        "Usher",
+        8
+      ],
+      [
+        "Mariah Carey",
+        7
+      ],
+      [
+        "Luther Vandross",
+        6
+      ],
+      [
+        "Alicia Keys",
+        4
+      ],
+      [
+        "Janet Jackson",
+        4
+      ],
+      [
+        "Prince",
+        3
+      ],
+      [
+        "Mary J. Blige",
+        0
+      ],
+      [
+        "Sade",
+        0
+      ],
+      [
+        "The Weeknd",
+        0
+      ],
+      [
+        "Anita Baker",
+        0
+      ],
+      [
+        "Frank Ocean",
+        0
+      ],
+      [
+        "SZA",
+        0
+      ]
+    ],
+    "clues": {
+      "Whitney Houston": [
+        "Was born in Newark, New Jersey, in 1963; her mother Cissy was a singer too.",
+        "Sang a famous national anthem at Super Bowl XXV in 1991.",
+        "Starred with Kevin Costner in The Bodyguard.",
+        "Her version of I Will Always Love You topped the charts for 14 weeks."
+      ],
+      "Beyoncé": [
+        "Was born in Houston, Texas, in 1981.",
+        "Released the albums Lemonade in 2016 and Cowboy Carter in 2024.",
+        "Has won more Grammy Awards than anyone else.",
+        "First became famous as a member of Destiny's Child."
+      ],
+      "Marvin Gaye": [
+        "Was born in Washington, D.C., in 1939.",
+        "Sang duets with Tammi Terrell, including Ain't No Mountain High Enough.",
+        "Released the 1971 album What's Going On.",
+        "Sang Let's Get It On and Sexual Healing."
+      ]
+    },
+    "sources": {
+      "Whitney Houston": [
+        "https://en.wikipedia.org/wiki/Whitney_Houston"
+      ],
+      "Beyoncé": [
+        "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+      ],
+      "Marvin Gaye": [
+        "https://en.wikipedia.org/wiki/Marvin_Gaye"
+      ]
+    }
+  },
+  {
+    "id": "scifi-movie",
+    "label": "Sci-fi movie",
+    "title": "GOAT sci-fi movie",
+    "group": "Movies",
+    "sub": "Sci-fi movie",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Star Wars",
+        24
+      ],
+      [
+        "The Matrix",
+        14
+      ],
+      [
+        "Back to the Future",
+        11
+      ],
+      [
+        "Alien",
+        8
+      ],
+      [
+        "Blade Runner",
+        7
+      ],
+      [
+        "Terminator 2: Judgment Day",
+        7
+      ],
+      [
+        "E.T. the Extra-Terrestrial",
+        6
+      ],
+      [
+        "2001: A Space Odyssey",
+        5
+      ],
+      [
+        "Interstellar",
+        5
+      ],
+      [
+        "Jurassic Park",
+        4
+      ],
+      [
+        "Inception",
+        0
+      ],
+      [
+        "Avatar",
+        0
+      ],
+      [
+        "Close Encounters of the Third Kind",
+        0
+      ],
+      [
+        "Arrival",
+        0
+      ],
+      [
+        "Dune",
+        0
+      ],
+      [
+        "Gravity",
+        0
+      ]
+    ],
+    "clues": {
+      "Star Wars": [
+        "Came out in May 1977 and was later retitled Episode IV - A New Hope.",
+        "John Williams wrote its score.",
+        "Its hero is a farm boy from the desert planet Tatooine.",
+        "Introduced Luke Skywalker, Han Solo and Darth Vader."
+      ],
+      "The Matrix": [
+        "Was written and directed by the Wachowskis and released in 1999.",
+        "Made the slow-motion effect called bullet time famous.",
+        "Laurence Fishburne offers the hero a red pill or a blue pill.",
+        "Keanu Reeves plays the hacker Neo."
+      ],
+      "Back to the Future": [
+        "Was directed by Robert Zemeckis and released in 1985.",
+        "Its time machine needs 1.21 gigawatts of power.",
+        "Christopher Lloyd plays Doc Brown.",
+        "Michael J. Fox drives a DeLorean to 1955."
+      ]
+    },
+    "sources": {
+      "Star Wars": [
+        "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+      ],
+      "The Matrix": [
+        "https://en.wikipedia.org/wiki/The_Matrix"
+      ],
+      "Back to the Future": [
+        "https://en.wikipedia.org/wiki/Back_to_the_Future"
+      ]
+    }
+  },
+  {
+    "id": "movie-director",
+    "label": "Movie director",
+    "title": "GOAT movie director",
+    "group": "Movies",
+    "sub": "Director",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Steven Spielberg",
+        26
+      ],
+      [
+        "Alfred Hitchcock",
+        12
+      ],
+      [
+        "Martin Scorsese",
+        11
+      ],
+      [
+        "Christopher Nolan",
+        10
+      ],
+      [
+        "Stanley Kubrick",
+        9
+      ],
+      [
+        "Quentin Tarantino",
+        8
+      ],
+      [
+        "Francis Ford Coppola",
+        6
+      ],
+      [
+        "James Cameron",
+        4
+      ],
+      [
+        "Akira Kurosawa",
+        3
+      ],
+      [
+        "Orson Welles",
+        2
+      ],
+      [
+        "Ridley Scott",
+        0
+      ],
+      [
+        "David Fincher",
+        0
+      ],
+      [
+        "Peter Jackson",
+        0
+      ],
+      [
+        "Spike Lee",
+        0
+      ],
+      [
+        "Greta Gerwig",
+        0
+      ],
+      [
+        "Denis Villeneuve",
+        0
+      ]
+    ],
+    "clues": {
+      "Steven Spielberg": [
+        "Was born in Cincinnati, Ohio, in 1946.",
+        "Co-founded the studio DreamWorks in 1994.",
+        "Won Best Director Oscars for Schindler's List and Saving Private Ryan.",
+        "Directed Jaws, E.T. and Jurassic Park."
+      ],
+      "Alfred Hitchcock": [
+        "Was born in London in 1899.",
+        "Made a quick cameo appearance in most of his own films.",
+        "Was called the Master of Suspense.",
+        "Directed Psycho, Vertigo and The Birds."
+      ],
+      "Martin Scorsese": [
+        "Grew up in Little Italy in New York City.",
+        "Won his only Best Director Oscar for The Departed.",
+        "Has directed Robert De Niro in ten feature films.",
+        "Directed Taxi Driver, Raging Bull and Goodfellas."
+      ]
+    },
+    "sources": {
+      "Steven Spielberg": [
+        "https://en.wikipedia.org/wiki/Steven_Spielberg"
+      ],
+      "Alfred Hitchcock": [
+        "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
+      ],
+      "Martin Scorsese": [
+        "https://en.wikipedia.org/wiki/Martin_Scorsese"
+      ]
+    }
+  },
+  {
+    "id": "pixar-movie",
+    "label": "Pixar movie",
+    "title": "GOAT Pixar movie",
+    "group": "Movies",
+    "sub": "Pixar movie",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Toy Story",
+        22
+      ],
+      [
+        "Finding Nemo",
+        14
+      ],
+      [
+        "Up",
+        12
+      ],
+      [
+        "The Incredibles",
+        10
+      ],
+      [
+        "WALL-E",
+        9
+      ],
+      [
+        "Inside Out",
+        8
+      ],
+      [
+        "Ratatouille",
+        7
+      ],
+      [
+        "Coco",
+        6
+      ],
+      [
+        "Monsters, Inc.",
+        6
+      ],
+      [
+        "Toy Story 3",
+        4
+      ],
+      [
+        "Toy Story 2",
+        0
+      ],
+      [
+        "Cars",
+        0
+      ],
+      [
+        "Soul",
+        0
+      ],
+      [
+        "A Bug's Life",
+        0
+      ],
+      [
+        "Brave",
+        0
+      ],
+      [
+        "Turning Red",
+        0
+      ]
+    ],
+    "clues": {
+      "Toy Story": [
+        "Came out in 1995 as the first fully computer-animated feature film.",
+        "Randy Newman wrote its song You've Got a Friend in Me.",
+        "Tom Hanks and Tim Allen voice its two leads.",
+        "Its heroes are a cowboy named Woody and Buzz Lightyear."
+      ],
+      "Finding Nemo": [
+        "Came out in 2003 and won the Oscar for Best Animated Feature.",
+        "Ellen DeGeneres voices a forgetful fish named Dory.",
+        "Is set largely on the Great Barrier Reef and in Sydney Harbour.",
+        "A clownfish father crosses the ocean to find his son."
+      ],
+      "Up": [
+        "Came out in 2009 and opened that year's Cannes Film Festival.",
+        "Its opening montage tells the story of Carl and Ellie's marriage.",
+        "A young Wilderness Explorer named Russell stows away on a flying house.",
+        "Carl ties thousands of balloons to his house to fly to South America."
+      ]
+    },
+    "sources": {
+      "Toy Story": [
+        "https://en.wikipedia.org/wiki/Toy_Story"
+      ],
+      "Finding Nemo": [
+        "https://en.wikipedia.org/wiki/Finding_Nemo"
+      ],
+      "Up": [
+        "https://en.wikipedia.org/wiki/Up_(2009_film)"
+      ]
+    }
+  },
+  {
+    "id": "nhl-player",
+    "label": "NHL player",
+    "title": "GOAT NHL player",
+    "group": "Sports",
+    "sub": "NHL player",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Wayne Gretzky",
+        40
+      ],
+      [
+        "Mario Lemieux",
+        12
+      ],
+      [
+        "Bobby Orr",
+        11
+      ],
+      [
+        "Gordie Howe",
+        9
+      ],
+      [
+        "Sidney Crosby",
+        7
+      ],
+      [
+        "Alex Ovechkin",
+        7
+      ],
+      [
+        "Connor McDavid",
+        5
+      ],
+      [
+        "Mark Messier",
+        3
+      ],
+      [
+        "Patrick Roy",
+        2
+      ],
+      [
+        "Jaromir Jagr",
+        2
+      ],
+      [
+        "Maurice Richard",
+        0
+      ],
+      [
+        "Martin Brodeur",
+        0
+      ],
+      [
+        "Steve Yzerman",
+        0
+      ],
+      [
+        "Nicklas Lidstrom",
+        0
+      ],
+      [
+        "Bobby Hull",
+        0
+      ],
+      [
+        "Jean Beliveau",
+        0
+      ]
+    ],
+    "clues": {
+      "Wayne Gretzky": [
+        "Was born in Brantford, Ontario, in 1961.",
+        "Was traded from Edmonton to Los Angeles in 1988.",
+        "Holds the NHL record for career points, with 2,857.",
+        "Was called The Great One and wore number 99."
+      ],
+      "Mario Lemieux": [
+        "Was born in Montreal in 1965.",
+        "Won the 1993 scoring title despite missing games for cancer treatment.",
+        "Later became an owner of the team he starred for.",
+        "Wore 66 and won Stanley Cups with Pittsburgh in 1991 and 1992."
+      ],
+      "Bobby Orr": [
+        "Was born in Parry Sound, Ontario, in 1948.",
+        "Is the only defenseman to lead the NHL in scoring, which he did twice.",
+        "Won the Norris Trophy eight years in a row.",
+        "Scored a famous flying Cup-winning goal for Boston in 1970."
+      ]
+    },
+    "sources": {
+      "Wayne Gretzky": [
+        "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+      ],
+      "Mario Lemieux": [
+        "https://en.wikipedia.org/wiki/Mario_Lemieux"
+      ],
+      "Bobby Orr": [
+        "https://en.wikipedia.org/wiki/Bobby_Orr"
+      ]
+    }
+  },
+  {
+    "id": "nba-team",
+    "label": "NBA team",
+    "title": "GOAT NBA team",
+    "group": "Sports",
+    "sub": "NBA team",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Los Angeles Lakers",
+        23
+      ],
+      [
+        "Boston Celtics",
+        21
+      ],
+      [
+        "Chicago Bulls",
+        15
+      ],
+      [
+        "Golden State Warriors",
+        10
+      ],
+      [
+        "San Antonio Spurs",
+        7
+      ],
+      [
+        "Miami Heat",
+        5
+      ],
+      [
+        "Detroit Pistons",
+        3
+      ],
+      [
+        "New York Knicks",
+        3
+      ],
+      [
+        "Philadelphia 76ers",
+        2
+      ],
+      [
+        "Houston Rockets",
+        2
+      ],
+      [
+        "Cleveland Cavaliers",
+        0
+      ],
+      [
+        "Dallas Mavericks",
+        0
+      ],
+      [
+        "Denver Nuggets",
+        0
+      ],
+      [
+        "Milwaukee Bucks",
+        0
+      ],
+      [
+        "Oklahoma City Thunder",
+        0
+      ],
+      [
+        "Phoenix Suns",
+        0
+      ]
+    ],
+    "clues": {
+      "Los Angeles Lakers": [
+        "Started in Minneapolis, which is where its nickname comes from.",
+        "Has won 17 NBA championships.",
+        "Magic Johnson and Kareem led its Showtime teams of the 1980s.",
+        "Kobe Bryant played his whole 20-season career there."
+      ],
+      "Boston Celtics": [
+        "Was founded in 1946 and plays at TD Garden.",
+        "Won eight championships in a row from 1959 to 1966.",
+        "Has won 18 NBA championships, the most of any team.",
+        "Bill Russell and Larry Bird starred for it."
+      ],
+      "Chicago Bulls": [
+        "Was founded in 1966 and plays at the United Center.",
+        "Won six championships in eight seasons in the 1990s.",
+        "Went 72-10 in the 1995-96 season.",
+        "Michael Jordan and Scottie Pippen led it."
+      ]
+    },
+    "sources": {
+      "Los Angeles Lakers": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Lakers"
+      ],
+      "Boston Celtics": [
+        "https://en.wikipedia.org/wiki/Boston_Celtics"
+      ],
+      "Chicago Bulls": [
+        "https://en.wikipedia.org/wiki/Chicago_Bulls"
+      ]
+    }
+  },
+  {
+    "id": "mlb-team",
+    "label": "MLB team",
+    "title": "GOAT MLB team",
+    "group": "Sports",
+    "sub": "MLB team",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "New York Yankees",
+        30
+      ],
+      [
+        "Los Angeles Dodgers",
+        15
+      ],
+      [
+        "Boston Red Sox",
+        11
+      ],
+      [
+        "St. Louis Cardinals",
+        8
+      ],
+      [
+        "San Francisco Giants",
+        6
+      ],
+      [
+        "Chicago Cubs",
+        6
+      ],
+      [
+        "Atlanta Braves",
+        4
+      ],
+      [
+        "Cincinnati Reds",
+        3
+      ],
+      [
+        "Detroit Tigers",
+        3
+      ],
+      [
+        "Baltimore Orioles",
+        2
+      ],
+      [
+        "Houston Astros",
+        0
+      ],
+      [
+        "Philadelphia Phillies",
+        0
+      ],
+      [
+        "Pittsburgh Pirates",
+        0
+      ],
+      [
+        "New York Mets",
+        0
+      ],
+      [
+        "Toronto Blue Jays",
+        0
+      ],
+      [
+        "Athletics",
+        0
+      ]
+    ],
+    "clues": {
+      "New York Yankees": [
+        "Moved from Baltimore in 1903 and were first called the Highlanders.",
+        "Have won 27 World Series, the most in baseball.",
+        "Their old Bronx ballpark was called the House That Ruth Built.",
+        "Babe Ruth, Joe DiMaggio, Mickey Mantle and Derek Jeter played for them."
+      ],
+      "Los Angeles Dodgers": [
+        "Started in Brooklyn and moved west in 1958.",
+        "Jackie Robinson broke baseball's color line with them in 1947.",
+        "Won back-to-back World Series in 2024 and 2025.",
+        "Shohei Ohtani signed a $700 million contract with them in 2023."
+      ],
+      "Boston Red Sox": [
+        "Play at Fenway Park, which opened in 1912.",
+        "Ended an 86-year championship drought in 2004.",
+        "Their tall left-field wall is called the Green Monster.",
+        "Ted Williams played his whole career for them."
+      ]
+    },
+    "sources": {
+      "New York Yankees": [
+        "https://en.wikipedia.org/wiki/New_York_Yankees"
+      ],
+      "Los Angeles Dodgers": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Dodgers"
+      ],
+      "Boston Red Sox": [
+        "https://en.wikipedia.org/wiki/Boston_Red_Sox"
+      ]
+    }
+  },
+  {
+    "id": "coach",
+    "label": "Coach (any sport)",
+    "title": "GOAT coach",
+    "group": "Sports",
+    "sub": "Coach",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Bill Belichick",
+        15
+      ],
+      [
+        "Phil Jackson",
+        14
+      ],
+      [
+        "Vince Lombardi",
+        13
+      ],
+      [
+        "John Wooden",
+        11
+      ],
+      [
+        "Nick Saban",
+        10
+      ],
+      [
+        "Gregg Popovich",
+        8
+      ],
+      [
+        "Red Auerbach",
+        6
+      ],
+      [
+        "Alex Ferguson",
+        5
+      ],
+      [
+        "Pat Riley",
+        3
+      ],
+      [
+        "Don Shula",
+        3
+      ],
+      [
+        "Bear Bryant",
+        0
+      ],
+      [
+        "Mike Krzyzewski",
+        0
+      ],
+      [
+        "Joe Torre",
+        0
+      ],
+      [
+        "Andy Reid",
+        0
+      ],
+      [
+        "Scotty Bowman",
+        0
+      ],
+      [
+        "Pat Summitt",
+        0
+      ]
+    ],
+    "clues": {
+      "Bill Belichick": [
+        "Was born in Nashville in 1952; his father coached at the Naval Academy.",
+        "Was hired as head coach at North Carolina in December 2024.",
+        "Won six Super Bowls as a head coach, the most ever.",
+        "Coached Tom Brady in New England for 20 seasons."
+      ],
+      "Phil Jackson": [
+        "Won two NBA titles as a player with the New York Knicks.",
+        "Was nicknamed the Zen Master.",
+        "Ran the triangle offense designed by Tex Winter.",
+        "Won 11 NBA titles as a coach with the Bulls and the Lakers."
+      ],
+      "Vince Lombardi": [
+        "Was born in Brooklyn in 1913.",
+        "Was one of Fordham's Seven Blocks of Granite as a player.",
+        "Won the first two Super Bowls with Green Bay.",
+        "The Super Bowl trophy is named after him."
+      ]
+    },
+    "sources": {
+      "Bill Belichick": [
+        "https://en.wikipedia.org/wiki/Bill_Belichick"
+      ],
+      "Phil Jackson": [
+        "https://en.wikipedia.org/wiki/Phil_Jackson"
+      ],
+      "Vince Lombardi": [
+        "https://en.wikipedia.org/wiki/Vince_Lombardi"
+      ]
+    }
+  },
+  {
+    "id": "video-game-character",
+    "label": "Video game character",
+    "title": "GOAT video game character",
+    "group": "Games",
+    "sub": "Game character",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Mario",
+        30
+      ],
+      [
+        "Link",
+        12
+      ],
+      [
+        "Sonic the Hedgehog",
+        9
+      ],
+      [
+        "Master Chief",
+        8
+      ],
+      [
+        "Pikachu",
+        8
+      ],
+      [
+        "Kratos",
+        6
+      ],
+      [
+        "Lara Croft",
+        5
+      ],
+      [
+        "Pac-Man",
+        5
+      ],
+      [
+        "Donkey Kong",
+        4
+      ],
+      [
+        "Samus Aran",
+        3
+      ],
+      [
+        "Solid Snake",
+        0
+      ],
+      [
+        "Cloud Strife",
+        0
+      ],
+      [
+        "Kirby",
+        0
+      ],
+      [
+        "Mega Man",
+        0
+      ],
+      [
+        "Crash Bandicoot",
+        0
+      ],
+      [
+        "Arthur Morgan",
+        0
+      ]
+    ],
+    "clues": {
+      "Mario": [
+        "First appeared in a 1981 arcade game, where he was called Jumpman.",
+        "Was created by Shigeru Miyamoto.",
+        "Is a plumber in a red cap and blue overalls.",
+        "Keeps rescuing Princess Peach from Bowser."
+      ],
+      "Link": [
+        "First appeared in 1986 and was created by Shigeru Miyamoto.",
+        "Wields the Master Sword and often plays an ocarina.",
+        "Usually wears a green tunic and a pointed cap.",
+        "Is the hero of The Legend of Zelda and is often mistaken for Zelda."
+      ],
+      "Sonic the Hedgehog": [
+        "Was created in 1991 as Sega's new mascot.",
+        "Collects golden rings and drops them when he gets hit.",
+        "His sidekick is a two-tailed fox named Tails.",
+        "Is a very fast blue animal voiced by Ben Schwartz in the movies."
+      ]
+    },
+    "sources": {
+      "Mario": [
+        "https://en.wikipedia.org/wiki/Mario"
+      ],
+      "Link": [
+        "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)"
+      ],
+      "Sonic the Hedgehog": [
+        "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)"
+      ]
+    }
+  },
+  {
+    "id": "cartoon-character",
+    "label": "Cartoon character",
+    "title": "GOAT cartoon character",
+    "group": "Heroes & characters",
+    "sub": "Cartoon character",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Bugs Bunny",
+        22
+      ],
+      [
+        "Mickey Mouse",
+        15
+      ],
+      [
+        "Homer Simpson",
+        13
+      ],
+      [
+        "SpongeBob SquarePants",
+        12
+      ],
+      [
+        "Snoopy",
+        7
+      ],
+      [
+        "Scooby-Doo",
+        6
+      ],
+      [
+        "Bart Simpson",
+        4
+      ],
+      [
+        "Daffy Duck",
+        3
+      ],
+      [
+        "Fred Flintstone",
+        3
+      ],
+      [
+        "Peter Griffin",
+        3
+      ],
+      [
+        "Goofy",
+        0
+      ],
+      [
+        "Donald Duck",
+        0
+      ],
+      [
+        "Popeye",
+        0
+      ],
+      [
+        "Rick Sanchez",
+        0
+      ],
+      [
+        "Garfield",
+        0
+      ],
+      [
+        "Eric Cartman",
+        0
+      ]
+    ],
+    "clues": {
+      "Bugs Bunny": [
+        "Made his official debut in the 1940 short A Wild Hare.",
+        "Was voiced for decades by Mel Blanc.",
+        "Often outsmarts Elmer Fudd and Yosemite Sam.",
+        "Asks \"Eh, what's up, Doc?\" while chewing a carrot."
+      ],
+      "Mickey Mouse": [
+        "Starred in Steamboat Willie in 1928.",
+        "Walt Disney himself provided his first voice.",
+        "His girlfriend is Minnie and his dog is Pluto.",
+        "Is Disney's mascot, with round black ears and red shorts."
+      ],
+      "Homer Simpson": [
+        "Is voiced by Dan Castellaneta.",
+        "Works as a safety inspector at a nuclear power plant.",
+        "Loves Duff beer and donuts.",
+        "Says \"D'oh!\" and is Bart's dad."
+      ]
+    },
+    "sources": {
+      "Bugs Bunny": [
+        "https://en.wikipedia.org/wiki/Bugs_Bunny"
+      ],
+      "Mickey Mouse": [
+        "https://en.wikipedia.org/wiki/Mickey_Mouse"
+      ],
+      "Homer Simpson": [
+        "https://en.wikipedia.org/wiki/Homer_Simpson"
+      ]
+    }
+  },
+  {
+    "id": "fictional-detective",
+    "label": "Fictional detective",
+    "title": "GOAT fictional detective",
+    "group": "Heroes & characters",
+    "sub": "Detective",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Sherlock Holmes",
+        38
+      ],
+      [
+        "Hercule Poirot",
+        11
+      ],
+      [
+        "Columbo",
+        10
+      ],
+      [
+        "Batman",
+        7
+      ],
+      [
+        "Jessica Fletcher",
+        5
+      ],
+      [
+        "Nancy Drew",
+        5
+      ],
+      [
+        "Miss Marple",
+        4
+      ],
+      [
+        "Benoit Blanc",
+        4
+      ],
+      [
+        "Adrian Monk",
+        3
+      ],
+      [
+        "Philip Marlowe",
+        3
+      ],
+      [
+        "Sam Spade",
+        0
+      ],
+      [
+        "Dick Tracy",
+        0
+      ],
+      [
+        "Veronica Mars",
+        0
+      ],
+      [
+        "Inspector Clouseau",
+        0
+      ],
+      [
+        "Shawn Spencer",
+        0
+      ],
+      [
+        "Encyclopedia Brown",
+        0
+      ]
+    ],
+    "clues": {
+      "Sherlock Holmes": [
+        "Was created by Arthur Conan Doyle in 1887.",
+        "Lives at 221B Baker Street in London.",
+        "Plays the violin, and his archenemy is Professor Moriarty.",
+        "His friend and partner is Dr. Watson."
+      ],
+      "Hercule Poirot": [
+        "Was created by Agatha Christie in 1920.",
+        "Is a retired police officer from Belgium with a fancy mustache.",
+        "Relies on his \"little grey cells.\"",
+        "Solves Murder on the Orient Express."
+      ],
+      "Columbo": [
+        "Was played by Peter Falk from 1968 to 2003.",
+        "Is an LAPD homicide lieutenant in a rumpled raincoat.",
+        "Often mentions his wife, who is never seen.",
+        "Is famous for saying \"Just one more thing.\""
+      ]
+    },
+    "sources": {
+      "Sherlock Holmes": [
+        "https://en.wikipedia.org/wiki/Sherlock_Holmes"
+      ],
+      "Hercule Poirot": [
+        "https://en.wikipedia.org/wiki/Hercule_Poirot"
+      ],
+      "Columbo": [
+        "https://en.wikipedia.org/wiki/Columbo"
+      ]
+    }
+  },
+  {
+    "id": "coffee-chain",
+    "label": "Coffee chain",
+    "title": "GOAT coffee chain",
+    "group": "Brands",
+    "sub": "Coffee chain",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Starbucks",
+        26
+      ],
+      [
+        "Dunkin'",
+        20
+      ],
+      [
+        "Dutch Bros",
+        12
+      ],
+      [
+        "Peet's Coffee",
+        8
+      ],
+      [
+        "Tim Hortons",
+        7
+      ],
+      [
+        "Philz Coffee",
+        5
+      ],
+      [
+        "Blue Bottle",
+        4
+      ],
+      [
+        "Caribou Coffee",
+        4
+      ],
+      [
+        "The Coffee Bean & Tea Leaf",
+        4
+      ],
+      [
+        "Scooter's Coffee",
+        2
+      ],
+      [
+        "Biggby Coffee",
+        0
+      ],
+      [
+        "Black Rifle Coffee",
+        0
+      ],
+      [
+        "Intelligentsia",
+        0
+      ],
+      [
+        "Stumptown",
+        0
+      ],
+      [
+        "Costa Coffee",
+        0
+      ],
+      [
+        "McCafé",
+        0
+      ]
+    ],
+    "clues": {
+      "Starbucks": [
+        "Was founded in Seattle in 1971, near Pike Place Market.",
+        "Is named after a character in Moby-Dick.",
+        "Its logo is a twin-tailed siren.",
+        "Sells the Pumpkin Spice Latte and the Frappuccino."
+      ],
+      "Dunkin'": [
+        "Was founded in Quincy, Massachusetts, in 1950.",
+        "Dropped the word Donuts from its name in 2019.",
+        "Sells donut holes called Munchkins.",
+        "Its slogan says America runs on it."
+      ],
+      "Dutch Bros": [
+        "Was founded in Grants Pass, Oregon, in 1992.",
+        "Was started by two brothers selling coffee from a pushcart.",
+        "Its baristas are called broistas.",
+        "Is known for drive-thru stands and Rebel energy drinks."
+      ]
+    },
+    "sources": {
+      "Starbucks": [
+        "https://en.wikipedia.org/wiki/Starbucks"
+      ],
+      "Dunkin'": [
+        "https://en.wikipedia.org/wiki/Dunkin'"
+      ],
+      "Dutch Bros": [
+        "https://en.wikipedia.org/wiki/Dutch_Bros"
+      ]
+    }
+  },
+  {
+    "id": "theme-park",
+    "label": "Theme park",
+    "title": "GOAT theme park",
+    "group": "Places",
+    "sub": "Theme park",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Disneyland",
+        22
+      ],
+      [
+        "Magic Kingdom",
+        18
+      ],
+      [
+        "Islands of Adventure",
+        10
+      ],
+      [
+        "Cedar Point",
+        9
+      ],
+      [
+        "EPCOT",
+        6
+      ],
+      [
+        "Universal Studios Hollywood",
+        6
+      ],
+      [
+        "Six Flags Magic Mountain",
+        5
+      ],
+      [
+        "Knott's Berry Farm",
+        4
+      ],
+      [
+        "Busch Gardens Tampa",
+        3
+      ],
+      [
+        "Dollywood",
+        3
+      ],
+      [
+        "SeaWorld Orlando",
+        0
+      ],
+      [
+        "Legoland California",
+        0
+      ],
+      [
+        "Kings Island",
+        0
+      ],
+      [
+        "Epic Universe",
+        0
+      ],
+      [
+        "Disney California Adventure",
+        0
+      ],
+      [
+        "Hersheypark",
+        0
+      ]
+    ],
+    "clues": {
+      "Disneyland": [
+        "Opened in Anaheim, California, in July 1955.",
+        "Is the only Disney park that Walt Disney saw finished.",
+        "Its castle is Sleeping Beauty Castle.",
+        "Calls itself The Happiest Place on Earth."
+      ],
+      "Magic Kingdom": [
+        "Opened near Orlando in October 1971.",
+        "Is the most visited theme park in the world.",
+        "Its castle is Cinderella Castle.",
+        "Is the first and best-known park at Walt Disney World."
+      ],
+      "Islands of Adventure": [
+        "Opened in Orlando in 1999.",
+        "Has the VelociCoaster and the Incredible Hulk Coaster.",
+        "Is home to Hogsmeade in The Wizarding World of Harry Potter.",
+        "Is Universal Orlando's second park, next to Universal Studios Florida."
+      ]
+    },
+    "sources": {
+      "Disneyland": [
+        "https://en.wikipedia.org/wiki/Disneyland"
+      ],
+      "Magic Kingdom": [
+        "https://en.wikipedia.org/wiki/Magic_Kingdom"
+      ],
+      "Islands of Adventure": [
+        "https://en.wikipedia.org/wiki/Universal_Islands_of_Adventure"
+      ]
+    }
+  },
+  {
+    "id": "us-city",
+    "label": "US city",
+    "title": "GOAT US city",
+    "group": "Places",
+    "sub": "US city",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "New York City",
+        20
+      ],
+      [
+        "Chicago",
+        11
+      ],
+      [
+        "San Diego",
+        10
+      ],
+      [
+        "San Francisco",
+        9
+      ],
+      [
+        "New Orleans",
+        8
+      ],
+      [
+        "Los Angeles",
+        7
+      ],
+      [
+        "Nashville",
+        6
+      ],
+      [
+        "Austin",
+        5
+      ],
+      [
+        "Boston",
+        5
+      ],
+      [
+        "Seattle",
+        4
+      ],
+      [
+        "Miami",
+        0
+      ],
+      [
+        "Denver",
+        0
+      ],
+      [
+        "Las Vegas",
+        0
+      ],
+      [
+        "Washington, D.C.",
+        0
+      ],
+      [
+        "Charleston",
+        0
+      ],
+      [
+        "Honolulu",
+        0
+      ]
+    ],
+    "clues": {
+      "New York City": [
+        "Has five boroughs.",
+        "Was called New Amsterdam when the Dutch ran it.",
+        "Is home to Central Park and Times Square.",
+        "Is nicknamed the Big Apple."
+      ],
+      "Chicago": [
+        "Much of it burned in the Great Fire of 1871.",
+        "Is famous for deep-dish pizza.",
+        "Is home to Wrigley Field and the Bean sculpture.",
+        "Is nicknamed the Windy City."
+      ],
+      "San Diego": [
+        "Is home to Balboa Park and its famous zoo.",
+        "Hosts Comic-Con every summer.",
+        "The aircraft carrier USS Midway is a museum on its waterfront.",
+        "Is California's second-largest city, right next to Tijuana."
+      ]
+    },
+    "sources": {
+      "New York City": [
+        "https://en.wikipedia.org/wiki/New_York_City"
+      ],
+      "Chicago": [
+        "https://en.wikipedia.org/wiki/Chicago"
+      ],
+      "San Diego": [
+        "https://en.wikipedia.org/wiki/San_Diego"
+      ]
+    }
+  },
+  {
+    "id": "national-park",
+    "label": "National park",
+    "title": "GOAT national park",
+    "group": "Places",
+    "sub": "National park",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Yellowstone",
+        22
+      ],
+      [
+        "Yosemite",
+        18
+      ],
+      [
+        "Grand Canyon",
+        16
+      ],
+      [
+        "Zion",
+        10
+      ],
+      [
+        "Glacier",
+        7
+      ],
+      [
+        "Great Smoky Mountains",
+        6
+      ],
+      [
+        "Grand Teton",
+        5
+      ],
+      [
+        "Rocky Mountain",
+        4
+      ],
+      [
+        "Acadia",
+        3
+      ],
+      [
+        "Arches",
+        3
+      ],
+      [
+        "Olympic",
+        0
+      ],
+      [
+        "Denali",
+        0
+      ],
+      [
+        "Bryce Canyon",
+        0
+      ],
+      [
+        "Sequoia",
+        0
+      ],
+      [
+        "Joshua Tree",
+        0
+      ],
+      [
+        "Everglades",
+        0
+      ]
+    ],
+    "clues": {
+      "Yellowstone": [
+        "Became the world's first national park in 1872.",
+        "Lies mostly in Wyoming.",
+        "Has more than half of the world's geysers.",
+        "Its most famous geyser is Old Faithful."
+      ],
+      "Yosemite": [
+        "Abraham Lincoln signed a law protecting its valley in 1864.",
+        "John Muir spent years campaigning for it.",
+        "Is in California's Sierra Nevada.",
+        "Is famous for Half Dome and El Capitan."
+      ],
+      "Grand Canyon": [
+        "Became a national park in 1919.",
+        "Is in northern Arizona.",
+        "Was carved by the Colorado River.",
+        "Is about a mile deep and 277 river miles long."
+      ]
+    },
+    "sources": {
+      "Yellowstone": [
+        "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+      ],
+      "Yosemite": [
+        "https://en.wikipedia.org/wiki/Yosemite_National_Park"
+      ],
+      "Grand Canyon": [
+        "https://en.wikipedia.org/wiki/Grand_Canyon_National_Park"
+      ]
+    }
+  },
+  {
+    "id": "sandwich",
+    "label": "Sandwich",
+    "title": "GOAT sandwich",
+    "group": "Food",
+    "sub": "Sandwich",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Philly Cheesesteak",
+        16
+      ],
+      [
+        "Reuben",
+        11
+      ],
+      [
+        "BLT",
+        10
+      ],
+      [
+        "Grilled Cheese",
+        9
+      ],
+      [
+        "Italian Sub",
+        9
+      ],
+      [
+        "French Dip",
+        7
+      ],
+      [
+        "Banh Mi",
+        6
+      ],
+      [
+        "Cuban Sandwich",
+        6
+      ],
+      [
+        "Club Sandwich",
+        5
+      ],
+      [
+        "Pastrami on Rye",
+        5
+      ],
+      [
+        "Meatball Sub",
+        0
+      ],
+      [
+        "Peanut Butter and Jelly",
+        0
+      ],
+      [
+        "Po' Boy",
+        0
+      ],
+      [
+        "Chicken Parm Sub",
+        0
+      ],
+      [
+        "Tuna Melt",
+        0
+      ],
+      [
+        "Muffuletta",
+        0
+      ]
+    ],
+    "clues": {
+      "Philly Cheesesteak": [
+        "Pat and Harry Olivieri are credited with inventing it in 1930.",
+        "Is often topped with Cheez Whiz.",
+        "Pat's and Geno's are rival shops famous for it.",
+        "Is thin-sliced beef and melted cheese on a roll, from Philadelphia."
+      ],
+      "Reuben": [
+        "Both Omaha and New York claim to have invented it.",
+        "Is usually made on rye bread.",
+        "Uses Russian or Thousand Island dressing.",
+        "Has corned beef, Swiss cheese and sauerkraut."
+      ],
+      "BLT": [
+        "Its name is an abbreviation.",
+        "Is best in summer, when tomatoes are ripe.",
+        "Is usually made on toasted white bread with mayo.",
+        "Is bacon, lettuce and tomato."
+      ]
+    },
+    "sources": {
+      "Philly Cheesesteak": [
+        "https://en.wikipedia.org/wiki/Cheesesteak"
+      ],
+      "Reuben": [
+        "https://en.wikipedia.org/wiki/Reuben_sandwich"
+      ],
+      "BLT": [
+        "https://en.wikipedia.org/wiki/BLT"
+      ]
+    }
+  },
+  {
+    "id": "dessert",
+    "label": "Dessert",
+    "title": "GOAT dessert",
+    "group": "Food",
+    "sub": "Dessert",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Cheesecake",
+        14
+      ],
+      [
+        "Apple Pie",
+        12
+      ],
+      [
+        "Brownies",
+        10
+      ],
+      [
+        "Chocolate Cake",
+        9
+      ],
+      [
+        "Ice Cream Sundae",
+        9
+      ],
+      [
+        "Tiramisu",
+        8
+      ],
+      [
+        "Crème Brûlée",
+        6
+      ],
+      [
+        "Key Lime Pie",
+        5
+      ],
+      [
+        "Banana Pudding",
+        5
+      ],
+      [
+        "Churros",
+        4
+      ],
+      [
+        "Carrot Cake",
+        0
+      ],
+      [
+        "Peach Cobbler",
+        0
+      ],
+      [
+        "Pumpkin Pie",
+        0
+      ],
+      [
+        "Strawberry Shortcake",
+        0
+      ],
+      [
+        "Red Velvet Cake",
+        0
+      ],
+      [
+        "Bread Pudding",
+        0
+      ]
+    ],
+    "clues": {
+      "Cheesecake": [
+        "Its New York style is dense and rich.",
+        "Usually sits on a graham cracker crust.",
+        "Is often topped with cherries or strawberries.",
+        "Is made mostly of cream cheese."
+      ],
+      "Apple Pie": [
+        "Usually has a lattice top or a double crust.",
+        "Is often served a la mode.",
+        "Is often made with Granny Smith fruit.",
+        "Is in the phrase \"As American as...\""
+      ],
+      "Brownies": [
+        "One story says the first ones were made at Chicago's Palmer House in 1893.",
+        "Fans argue whether they should be fudgy or cakey.",
+        "Many people fight over the edge pieces.",
+        "Are chocolate squares baked in a pan."
+      ]
+    },
+    "sources": {
+      "Cheesecake": [
+        "https://en.wikipedia.org/wiki/Cheesecake"
+      ],
+      "Apple Pie": [
+        "https://en.wikipedia.org/wiki/Apple_pie"
+      ],
+      "Brownies": [
+        "https://en.wikipedia.org/wiki/Chocolate_brownie"
+      ]
+    }
+  },
+  {
+    "id": "pizza-chain",
+    "label": "Pizza chain",
+    "title": "GOAT pizza chain",
+    "group": "Food",
+    "sub": "Pizza chain",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Domino's",
+        20
+      ],
+      [
+        "Pizza Hut",
+        15
+      ],
+      [
+        "Papa John's",
+        10
+      ],
+      [
+        "Little Caesars",
+        9
+      ],
+      [
+        "Round Table Pizza",
+        6
+      ],
+      [
+        "MOD Pizza",
+        5
+      ],
+      [
+        "Blaze Pizza",
+        5
+      ],
+      [
+        "Marco's Pizza",
+        4
+      ],
+      [
+        "Papa Murphy's",
+        4
+      ],
+      [
+        "Sbarro",
+        3
+      ],
+      [
+        "Chuck E. Cheese",
+        0
+      ],
+      [
+        "Jet's Pizza",
+        0
+      ],
+      [
+        "Hungry Howie's",
+        0
+      ],
+      [
+        "Mountain Mike's",
+        0
+      ],
+      [
+        "Donatos",
+        0
+      ],
+      [
+        "California Pizza Kitchen",
+        0
+      ]
+    ],
+    "clues": {
+      "Domino's": [
+        "Was founded in Ypsilanti, Michigan, in 1960.",
+        "Its logo is a game tile with three dots.",
+        "Its online tracker shows when your order goes in the oven.",
+        "Is the world's largest chain of its kind by sales."
+      ],
+      "Pizza Hut": [
+        "Was founded in Wichita, Kansas, in 1958.",
+        "Its old restaurants had a red roof you could spot from the road.",
+        "Its Book It! program rewarded kids for reading.",
+        "Is known for pan crust and Stuffed Crust."
+      ],
+      "Papa John's": [
+        "Was founded in Jeffersonville, Indiana, in 1984.",
+        "Its founder started out in a broom closet at his dad's tavern.",
+        "Sends a cup of garlic sauce with every order.",
+        "Its slogan was \"Better Ingredients. Better Pizza.\""
+      ]
+    },
+    "sources": {
+      "Domino's": [
+        "https://en.wikipedia.org/wiki/Domino's"
+      ],
+      "Pizza Hut": [
+        "https://en.wikipedia.org/wiki/Pizza_Hut"
+      ],
+      "Papa John's": [
+        "https://en.wikipedia.org/wiki/Papa_John's"
+      ]
+    }
+  },
+  {
+    "id": "donut",
+    "label": "Donut",
+    "title": "GOAT donut",
+    "group": "Snacks & drinks",
+    "sub": "Donut",
+    "kind": "daily",
+    "season": null,
+    "opts": [
+      [
+        "Glazed",
+        30
+      ],
+      [
+        "Boston Cream",
+        12
+      ],
+      [
+        "Chocolate Frosted",
+        10
+      ],
+      [
+        "Apple Fritter",
+        9
+      ],
+      [
+        "Maple Bar",
+        8
+      ],
+      [
+        "Jelly",
+        8
+      ],
+      [
+        "Old-Fashioned",
+        7
+      ],
+      [
+        "Sprinkle",
+        5
+      ],
+      [
+        "Cruller",
+        4
+      ],
+      [
+        "Powdered Sugar",
+        3
+      ],
+      [
+        "Bear Claw",
+        0
+      ],
+      [
+        "Cinnamon Twist",
+        0
+      ],
+      [
+        "Coconut",
+        0
+      ],
+      [
+        "Blueberry Cake",
+        0
+      ],
+      [
+        "Maple Bacon",
+        0
+      ],
+      [
+        "Long John",
+        0
+      ]
+    ],
+    "clues": {
+      "Glazed": [
+        "Krispy Kreme's Original is this kind.",
+        "When Krispy Kreme's Hot Now sign lights up, fresh ones are ready.",
+        "Is covered in a thin, shiny sugar coating.",
+        "Is the simple classic most shops sell the most of."
+      ],
+      "Boston Cream": [
+        "Is the official state donut of Massachusetts.",
+        "Is based on a pie first served at the Parker House hotel.",
+        "Is filled with vanilla custard.",
+        "Has chocolate icing on top."
+      ],
+      "Chocolate Frosted": [
+        "Is usually a yeast ring with a dark topping.",
+        "Often gets rainbow sprinkles on top.",
+        "Its icing tastes like cocoa.",
+        "Is a ring donut with brown icing."
+      ]
+    },
+    "sources": {
+      "Glazed": [
+        "https://en.wikipedia.org/wiki/Doughnut",
+        "https://www.krispykreme.com/menu/doughnuts"
+      ],
+      "Boston Cream": [
+        "https://en.wikipedia.org/wiki/Boston_cream_doughnut"
+      ],
+      "Chocolate Frosted": [
+        "https://en.wikipedia.org/wiki/Doughnut"
+      ]
+    }
   }
 ]
