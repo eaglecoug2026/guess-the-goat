@@ -455,6 +455,14 @@ test('more GOATs: groups first, then the categories in a group; new server group
   await page.locator('#grps').getByRole('button', { name: 'Food', exact: true }).click();
   await expect(cats).toContainText('Pizza topping');
   await expect(cats).not.toContainText('Pitcher');
+  // Places (D-44) comes right after Brands, and its categories play.
+  const groups = await page.locator('#grps .grp').allTextContents();
+  expect(groups.indexOf('Places')).toBe(groups.indexOf('Brands') + 1);
+  await page.locator('#grps').getByRole('button', { name: 'Places', exact: true }).click();
+  await expect(cats.getByRole('button', { name: /^Theme park/ })).toBeVisible();
+  await expect(cats.getByRole('button', { name: /^National park/ })).toBeVisible();
+  await cats.getByRole('button', { name: /^US city/ }).click();
+  await expect(page.locator('#title')).toHaveText('GOAT US city');
   await expect(page.locator('#grps').getByRole('button', { name: 'Testing' })).toBeVisible({ timeout: 5000 });
   await page.locator('#grps').getByRole('button', { name: 'Testing' }).click();
   await cats.getByRole('button', { name: /Extra one/ }).click();

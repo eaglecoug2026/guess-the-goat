@@ -7,8 +7,8 @@ const all = JSON.parse(readFileSync(new URL('../../content/categories.json', imp
 const one = () => structuredClone(all.find(c => c.id === 'nfl-quarterback'));
 const errs = c => validate([c]).errors;
 
-test('content/categories.json passes: 68 categories, unique ids, every one grouped', () => {
-  assert.equal(all.length, 68);
+test('content/categories.json passes: 92 categories, unique ids, every one grouped', () => {
+  assert.equal(all.length, 92);
   for (const c of all) assert.ok(c.group && c.sub, c.id + ' has a group and sub');
   // D-37: each family has exactly one "All" list, and no group is called NFL anymore.
   const fams = [...new Set(all.filter(c => c.family).map(c => c.family))].sort();
@@ -16,6 +16,13 @@ test('content/categories.json passes: 68 categories, unique ids, every one group
   for (const f of fams) assert.equal(all.filter(c => c.family === f && c.sub === 'All').length, 1, f + ' has one All');
   assert.equal(all.filter(c => c.group === 'NFL').length, 0);
   assert.deepEqual(validate(all).errors, []);
+});
+
+test('every content group has a place in the menu order (D-44)', () => {
+  const html = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+  const order = JSON.parse(html.match(/var GROUP_ORDER = (\[[^\]]*\]);/)[1].replace(/'/g, '"'));
+  for (const g of new Set(all.map(c => c.group))) assert.ok(order.includes(g), g + ' is in GROUP_ORDER');
+  assert.ok(order.indexOf('Places') > order.indexOf('Brands') && order.indexOf('Places') < order.indexOf('More'));
 });
 
 test('family must be null or 1-30 characters', () => {

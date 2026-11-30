@@ -80,3 +80,27 @@ Sources for each clued contender are in `content/categories.json` under `sources
 | 66 | GOAT MLB infielder | Lou Gehrig, Alex Rodriguez, Derek Jeter | 2026-11-27: written for Peter's new list | | |
 | 67 | GOAT MLB catcher | Johnny Bench, Yogi Berra, Mike Piazza | 2026-11-27: written for Peter's new list | | |
 | 68 | GOAT MLB pitcher | Nolan Ryan, Randy Johnson, Greg Maddux | 2026-11-27: written for Peter's new list | | |
+| 69 | GOAT reality TV show | Survivor, The Amazing Race, Jersey Shore | 2026-11-30: written for Peter's "Build all 24" | | |
+| 70 | GOAT late-night host | Johnny Carson, David Letterman, Conan O'Brien | 2026-11-30: written for Peter's "Build all 24" | | |
+| 71 | GOAT game show | Jeopardy!, The Price Is Right, Wheel of Fortune | 2026-11-30: written for Peter's "Build all 24" | | |
+| 72 | GOAT country singer | Johnny Cash, Dolly Parton, Garth Brooks | 2026-11-30: written for Peter's "Build all 24" | | |
+| 73 | GOAT boy band | Backstreet Boys, NSYNC, The Jackson 5 | 2026-11-30: written for Peter's "Build all 24" | | |
+| 74 | GOAT R&B singer | Whitney Houston, Beyoncé, Marvin Gaye | 2026-11-30: written for Peter's "Build all 24" | | |
+| 75 | GOAT sci-fi movie | Star Wars, The Matrix, Back to the Future | 2026-11-30: written for Peter's "Build all 24" | | |
+| 76 | GOAT movie director | Steven Spielberg, Alfred Hitchcock, Martin Scorsese | 2026-11-30: written for Peter's "Build all 24" | | |
+| 77 | GOAT Pixar movie | Toy Story, Finding Nemo, Up | 2026-11-30: written for Peter's "Build all 24" | | |
+| 78 | GOAT NHL player | Wayne Gretzky, Mario Lemieux, Bobby Orr | 2026-11-30: written for Peter's "Build all 24" | | |
+| 79 | GOAT NBA team | Los Angeles Lakers, Boston Celtics, Chicago Bulls | 2026-11-30: written for Peter's "Build all 24" | | |
+| 80 | GOAT MLB team | New York Yankees, Los Angeles Dodgers, Boston Red Sox | 2026-11-30: written for Peter's "Build all 24" | | |
+| 81 | GOAT coach | Bill Belichick, Phil Jackson, Vince Lombardi | 2026-11-30: written for Peter's "Build all 24" | | |
+| 82 | GOAT video game character | Mario, Link, Sonic the Hedgehog | 2026-11-30: written for Peter's "Build all 24" | | |
+| 83 | GOAT cartoon character | Bugs Bunny, Mickey Mouse, Homer Simpson | 2026-11-30: written for Peter's "Build all 24" | | |
+| 84 | GOAT fictional detective | Sherlock Holmes, Hercule Poirot, Columbo | 2026-11-30: written for Peter's "Build all 24" | | |
+| 85 | GOAT coffee chain | Starbucks, Dunkin', Dutch Bros | 2026-11-30: written for Peter's "Build all 24" | | |
+| 86 | GOAT theme park | Disneyland, Magic Kingdom, Islands of Adventure | 2026-11-30: written for Peter's "Build all 24" | | |
+| 87 | GOAT US city | New York City, Chicago, San Diego | 2026-11-30: written for Peter's "Build all 24" | | |
+| 88 | GOAT national park | Yellowstone, Yosemite, Grand Canyon | 2026-11-30: written for Peter's "Build all 24" | | |
+| 89 | GOAT sandwich | Philly Cheesesteak, Reuben, BLT | 2026-11-30: written for Peter's "Build all 24" | | |
+| 90 | GOAT dessert | Cheesecake, Apple Pie, Brownies | 2026-11-30: written for Peter's "Build all 24" | | |
+| 91 | GOAT pizza chain | Domino's, Pizza Hut, Papa John's | 2026-11-30: written for Peter's "Build all 24" | | |
+| 92 | GOAT donut | Glazed, Boston Cream, Chocolate Frosted | 2026-11-30: written for Peter's "Build all 24" | | |

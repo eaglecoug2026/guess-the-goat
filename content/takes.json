@@ -338,5 +338,125 @@
     {"author": "radar_gun_rosie", "pick": "Nolan Ryan", "reason": "Seven no-hitters and 5,714 strikeouts. Those are two records nobody is ever going to break."},
     {"author": "Desert Dave", "pick": "Randy Johnson", "reason": "Five Cy Youngs, four of them in a row, and a perfect game at 40. The Big Unit was terrifying to face."},
     {"author": "Peachtree Paula", "pick": "Greg Maddux", "reason": "Four straight Cy Youngs with a fastball that barely touched 90. Pure control and brains, a true artist."}
+  ],
+  "reality-tv-show": [
+    {"author": "islandvibes_kat", "pick": "Survivor", "reason": "Fifty seasons and it still works. Strategy, blindsides, Tribal Council drama. Every other competition show is a copy of this one."},
+    {"author": "Passport Pete", "pick": "The Amazing Race", "reason": "It's the only reality show that actually shows you the world. Real challenges, real teamwork, real meltdowns at the airport."},
+    {"author": "Seaside Sal", "pick": "Jersey Shore", "reason": "Nothing has ever been as entertaining as that first season. GTL, the Situation, Snooki. Pure chaos, pure gold."}
+  ],
+  "late-night-host": [
+    {"author": "Night Owl Norm", "pick": "Johnny Carson", "reason": "Thirty years and every comedian wanted his nod. The couch on that show could make a career overnight. He's the King of Late Night."},
+    {"author": "topten_tina", "pick": "David Letterman", "reason": "Stupid Pet Tricks, the Top Ten List, Paul Shaffer. He made late night weird and smart at the same time."},
+    {"author": "Coco fan Gabe", "pick": "Conan O'Brien", "reason": "The strangest, silliest host ever. The string dance, Triumph the Insult Comic Dog, the remote bits. He never once played it safe."}
+  ],
+  "game-show": [
+    {"author": "Daily Double Dee", "pick": "Jeopardy!", "reason": "The smartest show on TV, every night for 60 years. You learn something every episode and yell at the screen when you know it."},
+    {"author": "plinko_paul", "pick": "The Price Is Right", "reason": "Plinko, the Showcase Showdown, people sprinting down the aisle. It's pure joy, and it never gets old."},
+    {"author": "Vowel Buyer Val", "pick": "Wheel of Fortune", "reason": "My grandma watched it, my mom watched it, I watch it. Solving the puzzle before the contestants is the best feeling."}
+  ],
+  "country-singer": [
+    {"author": "Folsom Frank", "pick": "Johnny Cash", "reason": "Country, rock, gospel, prison concerts, and Hurt at the very end. Nobody had a voice or a life story like the Man in Black."},
+    {"author": "Smoky Mtn Sue", "pick": "Dolly Parton", "reason": "She wrote Jolene and I Will Always Love You on the same day. Plus she gives free books to millions of kids. Legend."},
+    {"author": "Lowplaces Larry", "pick": "Garth Brooks", "reason": "He sold more albums than anyone in country and turned concerts into stadium shows. Friends in Low Places still gets every bar singing."}
+  ],
+  "boy-band": [
+    {"author": "Millennium Mandy", "pick": "Backstreet Boys", "reason": "I Want It That Way is the most perfect pop song ever written. Thirty years later they still sell out arenas."},
+    {"author": "byebyebye_brandon", "pick": "NSYNC", "reason": "Better dancing, better songs, and they gave us Justin Timberlake. No Strings Attached sold 2.4 million in one week."},
+    {"author": "Motown Marcus", "pick": "The Jackson 5", "reason": "Four No. 1 hits in a row out of the gate, and Michael was only 11. Every boy band after them is chasing that."}
+  ],
+  "rb-singer": [
+    {"author": "the_voice_vee", "pick": "Whitney Houston", "reason": "That Super Bowl anthem. That key change in I Will Always Love You. Nobody has ever had a voice like hers."},
+    {"author": "BeyHive Bree", "pick": "Beyoncé", "reason": "Most Grammys of anyone ever, and she can sing, dance and run a whole stadium show. Untouchable."},
+    {"author": "Motor City Mo", "pick": "Marvin Gaye", "reason": "What's Going On is still the best album ever made. Smooth, political, heartbreaking. Marvin did it all."}
+  ],
+  "scifi-movie": [
+    {"author": "Tatooine Tom", "pick": "Star Wars", "reason": "It changed movies forever. The effects, the score, the opening crawl. Every blockbuster since 1977 owes it something."},
+    {"author": "redpill_riley", "pick": "The Matrix", "reason": "Bullet time, kung fu and a story that still messes with your head. Nothing looked like it before 1999."},
+    {"author": "88mph Maria", "pick": "Back to the Future", "reason": "The most perfect script ever. Funny, clever and every little setup pays off. Great Scott, it holds up."}
+  ],
+  "movie-director": [
+    {"author": "Amblin Andy", "pick": "Steven Spielberg", "reason": "Jaws, E.T., Raiders, Jurassic Park, Schindler's List. Nobody else has that many all-timers in that many genres."},
+    {"author": "Vertigo Vic", "pick": "Alfred Hitchcock", "reason": "He invented half the tricks every thriller still uses. Psycho's shower scene is from 1960 and it still works."},
+    {"author": "Goodfellas Gina", "pick": "Martin Scorsese", "reason": "Sixty years of classics and still making great movies in his 80s. Goodfellas alone settles it."}
+  ],
+  "pixar-movie": [
+    {"author": "Andy's Room Amy", "pick": "Toy Story", "reason": "It started everything. The first computer-animated movie ever, and it's still funny and still makes adults cry."},
+    {"author": "JustKeepSwimming", "pick": "Finding Nemo", "reason": "Funny, gorgeous and a real story about a dad. Dory is the best sidekick in any animated movie."},
+    {"author": "Balloon House Ben", "pick": "Up", "reason": "The first ten minutes are the best ten minutes Pixar ever made. Then it turns into a wild adventure. Perfect movie."}
+  ],
+  "nhl-player": [
+    {"author": "Ninety-Nine Nick", "pick": "Wayne Gretzky", "reason": "He has more assists than anyone else has points. They call him The Great One for a reason."},
+    {"author": "Steel City Stan", "pick": "Mario Lemieux", "reason": "Came back from cancer treatment and won the scoring title the same season. The most talented player who ever lived."},
+    {"author": "Parry Sound Pat", "pick": "Bobby Orr", "reason": "A defenseman who won scoring titles. He changed how the whole position is played."}
+  ],
+  "nba-team": [
+    {"author": "Showtime Shawn", "pick": "Los Angeles Lakers", "reason": "Mikan, West, Kareem, Magic, Shaq, Kobe, LeBron. No franchise has had more legends in the same jersey."},
+    {"author": "Banner 18 Bea", "pick": "Boston Celtics", "reason": "Eighteen titles, the most ever. Russell won eleven of them. Count the banners."},
+    {"author": "Windy City Wes", "pick": "Chicago Bulls", "reason": "Two three-peats and a 72-win season. The 90s Bulls were the best team anyone ever saw."}
+  ],
+  "mlb-team": [
+    {"author": "Bronx Bombers Bo", "pick": "New York Yankees", "reason": "Twenty-seven rings. Ruth, Gehrig, DiMaggio, Mantle, Jeter. Nobody else is close."},
+    {"author": "Chavez Ravine Rosa", "pick": "Los Angeles Dodgers", "reason": "Jackie Robinson, Koufax, Fernando, Kershaw and now Ohtani. Back-to-back champs. The best franchise in baseball right now."},
+    {"author": "Fenway Frankie", "pick": "Boston Red Sox", "reason": "Fenway, the Green Monster, and 2004 coming back from 3-0 down. Best ballpark, best story."}
+  ],
+  "coach": [
+    {"author": "Hoodie Hank", "pick": "Bill Belichick", "reason": "Six Super Bowl rings as a head coach, and two more as a coordinator. He beat everyone for twenty years."},
+    {"author": "Zen Zoe", "pick": "Phil Jackson", "reason": "Eleven titles. Yes, he had Jordan and Kobe, but nobody else won with them until he showed up."},
+    {"author": "Titletown Ted", "pick": "Vince Lombardi", "reason": "They named the Super Bowl trophy after him. That tells you everything."}
+  ],
+  "video-game-character": [
+    {"author": "Plumber Pat", "pick": "Mario", "reason": "More than 40 years and hundreds of games, and every one of them is fun. He is gaming."},
+    {"author": "HeroOfTime Hal", "pick": "Link", "reason": "Ocarina of Time, Breath of the Wild, Tears of the Kingdom. The best adventures in gaming all star this guy."},
+    {"author": "Chili Dog Chad", "pick": "Sonic the Hedgehog", "reason": "Attitude, speed and the best music on the Genesis. He made Sega cool."}
+  ],
+  "cartoon-character": [
+    {"author": "Wascally Wendy", "pick": "Bugs Bunny", "reason": "Eighty-plus years and he's still the coolest cartoon ever. He always wins, and he makes it look easy."},
+    {"author": "Steamboat Sam", "pick": "Mickey Mouse", "reason": "He built an empire. Every kid on Earth knows those ears."},
+    {"author": "Duff Man Doug", "pick": "Homer Simpson", "reason": "Thirty-plus seasons and he's still the funniest character on TV. Mmm... donuts."}
+  ],
+  "fictional-detective": [
+    {"author": "BakerSt Bella", "pick": "Sherlock Holmes", "reason": "Every detective since 1887 is a copy of him. The original and still the best."},
+    {"author": "Grey Cells Greg", "pick": "Hercule Poirot", "reason": "Agatha Christie wrote the best mysteries ever, and he's the star of most of them. The mustache alone wins."},
+    {"author": "Raincoat Ray", "pick": "Columbo", "reason": "You know who did it in the first ten minutes and it's still the best show ever. Just one more thing..."}
+  ],
+  "coffee-chain": [
+    {"author": "Venti Vanessa", "pick": "Starbucks", "reason": "There's one on every corner for a reason. Same drink, same taste, anywhere in the world."},
+    {"author": "Boston Brew Bob", "pick": "Dunkin'", "reason": "Good coffee, no fancy names, and it's fast. America runs on it, and so do I."},
+    {"author": "Rebel Rachel", "pick": "Dutch Bros", "reason": "The happiest people in coffee and the best drive-thru ever. The Rebel drinks are addictive."}
+  ],
+  "theme-park": [
+    {"author": "Matterhorn Mike", "pick": "Disneyland", "reason": "The original. Walt walked those streets himself. Nothing beats Main Street at night."},
+    {"author": "Castle Cam", "pick": "Magic Kingdom", "reason": "Bigger than Disneyland, and the fireworks over Cinderella Castle still make grown adults cry."},
+    {"author": "Hogsmeade Hana", "pick": "Islands of Adventure", "reason": "Hogsmeade, VelociCoaster, Hagrid's coaster. The best rides of any park, period."}
+  ],
+  "us-city": [
+    {"author": "Empire State Ed", "pick": "New York City", "reason": "The best food, the best museums, Broadway and Central Park. There's no other city like it."},
+    {"author": "Deep Dish Dana", "pick": "Chicago", "reason": "Best skyline in America, best food, and the lakefront in summer can't be beat."},
+    {"author": "Sunny Sophie SD", "pick": "San Diego", "reason": "Seventy degrees all year, beaches, tacos and Balboa Park. Why would anyone live anywhere else?"}
+  ],
+  "national-park": [
+    {"author": "Old Faithful Fay", "pick": "Yellowstone", "reason": "Geysers, bison, wolves, hot springs, all in one park. It was the first national park, and it's still the best."},
+    {"author": "El Cap Eli", "pick": "Yosemite", "reason": "Half Dome, El Capitan, the waterfalls. Standing in that valley feels unreal."},
+    {"author": "Rim Trail Rita", "pick": "Grand Canyon", "reason": "No picture prepares you for it. You walk up to the edge and it just keeps going."}
+  ],
+  "sandwich": [
+    {"author": "Wit Whiz Walt", "pick": "Philly Cheesesteak", "reason": "Thin beef, onions, Whiz, a soft roll. Hot, messy and perfect. Every other sandwich is a side dish."},
+    {"author": "Rye Not Rachel", "pick": "Reuben", "reason": "Corned beef, sauerkraut, Swiss and dressing, grilled on rye. Every bite has everything."},
+    {"author": "Summer Tomato Tim", "pick": "BLT", "reason": "Three ingredients and it's still perfect. Bacon makes everything better."}
+  ],
+  "dessert": [
+    {"author": "Graham Crust Gail", "pick": "Cheesecake", "reason": "Rich, creamy, and there's a flavor for everyone. A whole restaurant chain is named after it."},
+    {"author": "A la Mode Al", "pick": "Apple Pie", "reason": "Warm, with vanilla ice cream melting on top. That's the American dream right there."},
+    {"author": "Corner Piece Cora", "pick": "Brownies", "reason": "Fudgy, chewy, and the corner pieces are the best bite in all of dessert."}
+  ],
+  "pizza-chain": [
+    {"author": "Tracker Tammy", "pick": "Domino's", "reason": "Cheap, fast, and the app is the best in the business. You know exactly when it's coming."},
+    {"author": "Book It Brian", "pick": "Pizza Hut", "reason": "Pan pizza, red cups, Book It! and the salad bar. Every birthday party in the 90s was here."},
+    {"author": "Garlic Dip Dan", "pick": "Papa John's", "reason": "That garlic sauce alone wins it. Better ingredients, better pizza."}
+  ],
+  "donut": [
+    {"author": "Hot Now Hannah", "pick": "Glazed", "reason": "A hot Krispy Kreme glazed right off the line beats anything else in the case. Simple is best."},
+    {"author": "Custard Carl", "pick": "Boston Cream", "reason": "Custard inside, chocolate on top. It's a dessert pretending to be breakfast."},
+    {"author": "Sprinkles Sid", "pick": "Chocolate Frosted", "reason": "Every kid's favorite, and every adult's too if they're honest. Add sprinkles and it's perfect."}
   ]
 }
