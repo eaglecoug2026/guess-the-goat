@@ -625,7 +625,7 @@ test('the debate: one take only, no Show all link', async ({ page }) => {
 test('visit count for Site Stats: one per page, first visit and first today, no player ID (D-35)', async ({ page }) => {
   const { backend: b, errors } = await open(page, { path: '/?r=abcd2345' });
   await expect.poll(() => b.beacons.length).toBe(1);
-  expect(b.beacons[0]).toMatchObject({ site: 'goat', path: '/', ref: '', utm: '', shared: true, first_today: true, new: true });
+  expect(b.beacons[0]).toMatchObject({ site: 'goat', path: '/', ref: '', utm: '', shared: true, first_today: true, new: true, details: true });
   const player = await page.evaluate(() => JSON.parse(localStorage.getItem('goat-player')));
   expect(JSON.stringify(b.beacons)).not.toContain(player);
   await expect(page.locator('#tag')).toHaveText('Daily GOAT #10 · Jan 10');
